@@ -1,0 +1,32 @@
+# sitemon configuration example
+# Copy this file to ~/.sitemon/config.yaml and edit as needed.
+
+# How often to check targets (used by 'sitemon watch').
+interval: 30s
+
+# HTTP request timeout per check.
+timeout: 10s
+
+# List of targets to monitor.
+targets:
+  - url: https://example.com
+    name: Example
+    # expected_status defaults to 200 if omitted.
+    expected_status: 200
+
+  - url: https://httpbin.org/status/200
+    name: HTTPBin
+
+  # API endpoint that returns 201
+  # - url: https://api.example.com/health
+  #   name: My API
+  #   expected_status: 201
+
+# Optional notifications.
+notifications:
+  # Paste your Slack Incoming Webhook URL here to get DOWN alerts.
+  slack_webhook: ""
+
+# Where to store check history (JSON).
+storage:
+  path: ~/.sitemon/history.json

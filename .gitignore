@@ -1,0 +1,18 @@
+# Binary
+sitemon
+sitemon.exe
+sitemon-*
+
+# Build artifacts
+dist/
+
+# Local config (keep only config.example.yaml)
+config.yaml
+
+# Claude Code
+.claude/
+
+# IDE
+.idea/
+.vscode/
+*.swp
